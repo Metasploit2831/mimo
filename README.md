@@ -49,6 +49,16 @@ mimo.setState('listening')
 
 See the [live Docs section](https://metasploit2831.github.io/mimo/#docs) for framework examples, export options and the complete state API.
 
+## Analytics
+
+The site is wired for Google Analytics 4, but tracking stays off until a measurement ID is supplied. To enable it for a deployment, create a Web data stream in Google Analytics, copy its `G-XXXXXXXXXX` Measurement ID, and build with:
+
+```sh
+VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX npm run build
+```
+
+The app records page views as visitors move between Home, Studio, Expressions, AI Demo and Docs. No analytics data is sent when the variable is blank. Google Play Console analytics is for Android apps; this website uses GA4.
+
 ### Docs — copy the integration
 
 The Docs section explains the browser SDK, exports and state API in one place. Everything runs locally in the browser: there is no account, API key or backend required for the demo. [Open Docs live →](https://metasploit2831.github.io/mimo/#docs)
