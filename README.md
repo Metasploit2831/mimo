@@ -10,21 +10,27 @@ Mimo is a local character playground and a browser animation SDK. Pick a Mimo, r
 
 ## What you can do
 
+### Home — meet the Mimos
+
+![Mimo home page](docs/screenshots/home.png)
+
+The landing page introduces the seven named personalities, lets you shuffle the cast, and links into the expression wall, Studio, AI demo and documentation. It is designed to explain the project at a glance before anyone edits a character.
+
+### Studio — shape a character
+
 ![Mimo Studio editor](docs/screenshots/studio.png)
 
-### Shape a character
+Open Studio, click the head or body, and drag the Bézier points to make the silhouette yours. Double-click an outline to add an anchor, press Delete to remove one, and use the undo/redo controls when you want to explore. The editor keeps the eyes inside the head while you reshape it, so every playful experiment stays expressive. Color, proportions, materials, motion, companions and 28 expressions are all available in the same workspace.
 
-Open Studio, click the head or body, and drag the Bézier points to make the silhouette yours. Double-click an outline to add an anchor, press Delete to remove one, and use the undo/redo controls when you want to explore. The editor keeps the eyes inside the head while you reshape it, so every playful experiment stays expressive.
+### Expressions — give it a mood
 
-### Give it a mood
+The expression gallery is a visual index of every available face. Pick one to preview it, then bring it into Studio or use it as the next state in your own app. The expression wall also turns a selected mood into a playful wave across the page.
 
-![Mimo character expressions](docs/screenshots/expressions.png)
+### AI Demo — use it in a chatbot
 
-Choose from 28 expressions, seven named Mimos and independent dog/cat companions. The expression wall lets you send a feeling across the room, while the assistant demo shows how the character can react to a message in real time.
+![Mimo AI demo](docs/screenshots/demo.png)
 
-### Use it in a chatbot
-
-![Mimo assistant integration](docs/screenshots/assistant.png)
+The AI Demo is a local, scripted conversation showing how an assistant can react while it speaks. The character changes state as the conversation moves from listening to processing to a final emotion, with a copyable integration snippet beside it.
 
 Mimo runs locally in the browser, so there is no API key or backend to configure. Download `mimo.js`, mount it in an element, and update its state whenever your assistant receives a message:
 
@@ -40,6 +46,12 @@ mimo.setState('listening')
 ```
 
 See the [SDK guide](SDK.md) for framework examples, export options and the complete state API.
+
+### Docs — copy the integration
+
+![Mimo documentation](docs/screenshots/docs.png)
+
+The Docs section explains the browser SDK, exports and state API in one place. Everything runs locally in the browser: there is no account, API key or backend required for the demo.
 
 ## Open Mimo
 
