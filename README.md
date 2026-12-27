@@ -12,7 +12,7 @@ Mimo is a local character playground and a browser animation SDK. Pick a Mimo, r
 
 ### Home — meet the Mimos
 
-![Mimo home page](docs/screenshots/home.png)
+![Mimo home page](docs/screenshots/home-2026-12-27.png)
 
 The landing page introduces the seven named personalities, lets you shuffle the cast, and links into the expression wall, Studio, AI demo and documentation. [Preview Home live →](https://metasploit2831.github.io/mimo/#home)
 
