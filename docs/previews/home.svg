@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">Mimo home section preview</title><desc id="desc">Dark landing page with a colorful cast of Mimo characters.</desc>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#8be8bc"/><stop offset="1" stop-color="#86b9ff"/></linearGradient></defs>
+  <rect width="1200" height="540" rx="28" fill="#0b0d10"/><path d="M40 108H1160M40 430H1160" stroke="#272d35"/>
+  <text x="60" y="68" fill="#f4f7fb" font-family="Inter,Arial" font-size="28" font-weight="700">mimo.</text><text x="950" y="68" fill="#a9b2bf" font-family="Inter,Arial" font-size="18">Studio · Expressions · Docs</text>
+  <text x="60" y="190" fill="#f4f7fb" font-family="Inter,Arial" font-size="62" font-weight="700">Little shapes.</text><text x="60" y="258" fill="url(#g)" font-family="Inter,Arial" font-size="62" font-weight="700">Big feelings.</text>
+  <text x="64" y="306" fill="#a9b2bf" font-family="Inter,Arial" font-size="20">Meet the seven named Mimos and give your interface a personality.</text>
+  <rect x="64" y="350" width="190" height="52" rx="26" fill="#f4f7fb"/><text x="99" y="384" fill="#0b0d10" font-family="Inter,Arial" font-size="18" font-weight="700">Open Studio</text>
+  <g transform="translate(650 150)"><circle cx="120" cy="105" r="92" fill="#8be8bc"/><circle cx="120" cy="320" r="120" fill="#43a7a0" opacity=".85"/><circle cx="370" cy="150" r="88" fill="#ff99ca"/><circle cx="570" cy="90" r="68" fill="#85beff"/><circle cx="440" cy="350" r="108" fill="#ff9075"/><circle cx="710" cy="300" r="92" fill="#d0a9ff"/><g fill="#0b0d10"><rect x="87" y="94" width="14" height="32" rx="7"/><rect x="139" y="94" width="14" height="32" rx="7"/><rect x="340" y="140" width="14" height="30" rx="7"/><rect x="392" y="140" width="14" height="30" rx="7"/></g></g>
+</svg>

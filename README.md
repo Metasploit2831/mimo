@@ -12,9 +12,13 @@ Mimo is a local character playground and a browser animation SDK. Pick a Mimo, r
 
 ### Home — meet the Mimos
 
+![Mimo home section preview](docs/previews/home.svg)
+
 The landing page introduces the seven named personalities, lets you shuffle the cast, and links into the expression wall, Studio, AI demo and documentation. [Preview Home live →](https://metasploit2831.github.io/mimo/#home)
 
 ### Studio — shape a character
+
+![Mimo Studio section preview](docs/previews/studio.svg)
 
 Open Studio, click the head or body, and drag the Bézier points to make the silhouette yours. Double-click an outline to add an anchor, press Delete to remove one, and use the undo/redo controls when you want to explore. The editor keeps the eyes inside the head while you reshape it, so every playful experiment stays expressive. Color, proportions, materials, motion, companions and 28 expressions are all available in the same workspace. [Open Studio live →](https://metasploit2831.github.io/mimo/#studio)
 
@@ -23,6 +27,8 @@ Open Studio, click the head or body, and drag the Bézier points to make the sil
 The expression gallery is a visual index of every available face. Pick one to preview it, then bring it into Studio or use it as the next state in your own app. The expression wall also turns a selected mood into a playful wave across the page.
 
 ### AI Demo — use it in a chatbot
+
+![Mimo AI demo section preview](docs/previews/demo.svg)
 
 The AI Demo is a local, scripted conversation showing how an assistant can react while it speaks. The character changes state as the conversation moves from listening to processing to a final emotion, with a copyable integration snippet beside it.
 
