@@ -41,7 +41,7 @@ mimo.setState('listening')
 // Later: mimo.setExpression('happy')
 ```
 
-See the [SDK guide](SDK.md) for framework examples, export options and the complete state API.
+See the [live Docs section](https://metasploit2831.github.io/mimo/#docs) for framework examples, export options and the complete state API.
 
 ### Docs — copy the integration
 
@@ -59,15 +59,15 @@ The assistant preview runs the Mimo SDK in your browser. Switch characters with 
 
 Use the sun or moon to switch themes. This edition starts in dark mode even if an older version stored light mode automatically. The app remembers subsequent choices, your latest design and sound preferences in local storage when available. Different browsers and origins keep separate preferences. Download JSON to keep an independent copy of your settings.
 
-| Destination | Address with the development server running |
+| Destination | Live preview |
 | --- | --- |
-| Studio | [Character editor](http://127.0.0.1:5173/#studio) |
-| Home | [Meet the Mimos](http://127.0.0.1:5173/#home) |
-| Expression wall | [Catch a feeling](http://127.0.0.1:5173/#mood-wall) |
-| Assistant preview | [Try the SDK](http://127.0.0.1:5173/#try-mimo) |
-| Expressions | [Animated gallery](http://127.0.0.1:5173/#expressions) |
-| AI demo | [Simulated chat](http://127.0.0.1:5173/#demo) |
-| Docs | [SDK quick start](http://127.0.0.1:5173/#docs) |
+| Studio | [Character editor](https://metasploit2831.github.io/mimo/#studio) |
+| Home | [Meet the Mimos](https://metasploit2831.github.io/mimo/#home) |
+| Expression wall | [Catch a feeling](https://metasploit2831.github.io/mimo/#mood-wall) |
+| Assistant preview | [Try the SDK](https://metasploit2831.github.io/mimo/#try-mimo) |
+| Expressions | [Animated gallery](https://metasploit2831.github.io/mimo/#expressions) |
+| AI demo | [Simulated chat](https://metasploit2831.github.io/mimo/#demo) |
+| Docs | [SDK quick start](https://metasploit2831.github.io/mimo/#docs) |
 
 ## Try it
 
@@ -102,13 +102,12 @@ The separate **Mimo-web.zip** release contains the files ready for static hostin
 
 ## Architecture
 
-- [Landing](src/Landing.tsx) arranges the seven signature designs and assigns individual animation start times. The [portraits](src/Portraits.tsx) use the same face contours, materials and pet renderer as Studio. [Identity](src/identity.tsx) defines the wordmark and theme-aware accent colors.
+- The landing page arranges the seven signature designs and assigns individual animation start times. The portraits use the same face contours, materials and pet renderer as Studio, while the identity layer keeps the wordmark and theme-aware accent colors consistent.
 
-- React and TypeScript handle the interface, undo history, preferences, keyboard access and navigation. The original [prototype](baseline/shape-alive-frost-v15.html) remains separate.
-- [Geometry](src/engine/geometry.js) defines smooth closed Bézier contours, seven signature profiles, cross-shape interpolation and geometry-aware eye placement. [ShapeEditor](src/ShapeEditor.tsx) exposes the same contours as interactive SVG handles.
-- [Materials](src/engine/material.js) use bicubic color meshes, drifting noise fields, procedural frost, contour lighting and a transparent bottom fade. [Motion](src/engine/motion.js) controls head and body movement, blinks and eye morphs. [Friends](src/engine/pets.js) use distinct poses and animated ear and tail contours.
-- The [Canvas renderer](src/engine/render.js) works without WebGL. Studio limits inactive gallery previews to 15 fps, raises the rate on hover, pauses offscreen previews and respects reduced motion. All animation clocks and sounds are local.
-- [Mimo SDK](src/engine/index.js) exposes that renderer to other applications. The build bundles a portable copy for the [source generator](src/export.ts). See [SDK.md](SDK.md) for API details, framework examples and export behavior.
+- React and TypeScript handle the interface, undo history, preferences, keyboard access and navigation. Geometry defines smooth closed Bézier contours, seven signature profiles, cross-shape interpolation and geometry-aware eye placement. The editor exposes those contours as interactive SVG handles.
+- Materials use bicubic color meshes, drifting noise fields, procedural frost, contour lighting and a transparent bottom fade. Motion controls head and body movement, blinks and eye morphs. Companions use distinct poses and animated ear and tail contours.
+- The Canvas renderer works without WebGL. Studio limits inactive gallery previews to 15 fps, raises the rate on hover, pauses offscreen previews and respects reduced motion. All animation clocks and sounds are local.
+- The Mimo SDK exposes that renderer to other applications. Use the [live Docs section](https://metasploit2831.github.io/mimo/#docs) for the API overview and integration example.
 
 ## What changed from Shape Alive
 
@@ -127,4 +126,4 @@ npm run check:offline
 
 The main Playwright suite starts its own development server if necessary. To run the accessibility checks, keep the development server running on port 5173 in another terminal and run `npm run check:accessibility`. The full axe report goes to `artifacts/axe-report.json`.
 
-See [QA.md](QA.md) for observed results and limits. The original project credits [Josh Kim’s Visi](https://github.com/joshkim456/visi). Bundled software and font licenses are in [third-party notices](public/THIRD-PARTY-NOTICES.txt).
+The original project credits [Josh Kim’s Visi](https://github.com/joshkim456/visi). Bundled software and font licenses are in [third-party notices](THIRD-PARTY-NOTICES.txt).
