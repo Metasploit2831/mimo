@@ -1,6 +1,6 @@
 # mimo.
 
-**Little shapes. Big feelings.**
+**Every response deserves a reaction.**
 
 [**▶ View the live Mimo playground**](https://metasploit2831.github.io/mimo/) · [GitHub repository](https://github.com/Metasploit2831/mimo)
 
