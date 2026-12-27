@@ -1,0 +1,357 @@
+.play-footer {
+  padding-top: clamp(32px, 5vw, 86px);
+  border-top: 1px solid var(--line);
+}
+.farewell {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 302fr 66fr 302fr 206fr 64fr;
+  gap: 1.48%;
+  aspect-ratio: 1000/384;
+  container-type: inline-size;
+  align-items: end;
+  margin-block: 1% 5%;
+}
+.footer-note {
+  position: absolute;
+  top: 4%;
+  right: 3.4%;
+  color: var(--muted);
+  font: 500 clamp(21px, 2.38cqw, 39px)/1 var(--hand);
+  rotate: 6deg;
+  pointer-events: none;
+}
+.footer-note svg {
+  position: absolute;
+  width: 2.6em;
+  right: 60%;
+  top: 115%;
+  rotate: -14deg;
+}
+.word-key {
+  position: relative;
+  height: 20.7cqw;
+  min-width: 0;
+  color: var(--ink);
+  --tint: var(--day);
+  --scale: 35cqw;
+  --lift: 0cqw;
+  --offset: 50%;
+  --angle: 0deg;
+}
+[data-theme='dark'] .word-key {
+  --tint: var(--night);
+}
+.word-key::after {
+  content: '';
+  position: absolute;
+  width: min(100%, 16cqw);
+  height: 50%;
+  bottom: 98%;
+  left: var(--offset);
+  translate: -50% 0;
+}
+.key-4::after {
+  display: none;
+}
+.word-key .glyph,
+.word-key svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.glyph {
+  transition:
+    color 0.3s,
+    scale 0.33s cubic-bezier(0.2, 1.65, 0.33, 1);
+  transform-origin: bottom;
+}
+.word-key.awake .glyph {
+  color: var(--tint);
+  scale: 1.025 0.97;
+}
+.word-key:active .glyph {
+  scale: 1.01 0.91;
+}
+.letter-i,
+.letter-dot,
+.letter-o {
+  display: block;
+  background: currentColor;
+}
+.letter-i {
+  width: 100%;
+  height: 98%;
+  position: absolute;
+  bottom: 0;
+}
+.letter-i::before {
+  content: '';
+  position: absolute;
+  bottom: 111%;
+  left: -5%;
+  width: 110%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: currentColor;
+  transition:
+    scale 0.32s ease-out,
+    opacity 0.24s;
+}
+.key-1.awake .letter-i::before {
+  scale: 0;
+  opacity: 0;
+}
+.letter-o {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 101%;
+  gap: 18%;
+  border-radius: 50%;
+}
+.letter-o b {
+  width: 14%;
+  height: 31%;
+  border-radius: 100px;
+  background: var(--bg);
+  translate: var(--eye-x, 0px) var(--eye-y, 0px);
+  transition: translate 0.15s ease-out;
+  animation: blink-logo 5.4s ease-in-out infinite;
+}
+@keyframes blink-logo {
+  0%,
+  54%,
+  58%,
+  100% {
+    scale: 1 1;
+  }
+  56% {
+    scale: 1 0.05;
+  }
+}
+.key-3.awake b:last-child {
+  animation: none;
+  height: 7%;
+  scale: 1.15 1;
+  rotate: -12deg;
+}
+.key-3.awake b:first-child {
+  animation: none;
+}
+.letter-dot {
+  width: 100%;
+  aspect-ratio: 1;
+  position: absolute;
+  bottom: 0;
+  border-radius: 50%;
+}
+.peek-window {
+  display: block;
+  position: absolute;
+  height: 23cqw;
+  bottom: calc(100% - 2.4cqw);
+  left: var(--offset);
+  translate: -50% 0;
+  width: 24cqw;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+.peeker {
+  display: block;
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  height: var(--scale);
+  aspect-ratio: 600/440;
+  top: calc(100% - var(--lift));
+  rotate: var(--angle);
+  transform-origin: center 30%;
+  transition:
+    top 0.53s cubic-bezier(0.21, 1.29, 0.36, 1),
+    rotate 0.55s cubic-bezier(0.25, 1.5, 0.41, 1);
+}
+.word-key.awake .peeker {
+  top: calc(100% - var(--up));
+  rotate: calc(-1 * var(--angle));
+}
+.word-key[data-hop='1'] .peeker {
+  animation: pop-key 0.55s ease-out;
+}
+.word-key[data-hop='2'] .peeker {
+  animation: pop-other 0.55s ease-out;
+}
+@keyframes pop-key {
+  50% {
+    transform: translateY(-8%) rotate(8deg);
+  }
+}
+@keyframes pop-other {
+  50% {
+    transform: translateY(-8%) rotate(-8deg);
+  }
+}
+.key-0 {
+  --scale: 36cqw;
+  --lift: 15.3cqw;
+  --up: 18.3cqw;
+  --offset: 41%;
+  --angle: -10deg;
+}
+.key-1 {
+  --scale: 35cqw;
+  --up: 20.2cqw;
+  --angle: 8deg;
+}
+.key-1 .peek-window {
+  width: 11cqw;
+}
+.key-2 {
+  --scale: 39cqw;
+  --lift: 16.3cqw;
+  --up: 21.3cqw;
+  --offset: 61%;
+  --angle: -3deg;
+}
+.key-0 .peek-window,
+.key-2 .peek-window {
+  bottom: calc(100% - 3.7cqw);
+}
+.key-3 {
+  --scale: 31cqw;
+  --up: 14.5cqw;
+  --angle: 8deg;
+}
+.key-3 .peek-window {
+  width: 13cqw;
+}
+.key-4 .peek-window {
+  width: 11cqw;
+  bottom: 4cqw;
+}
+.key-4 {
+  --scale: 27cqw;
+  --up: 14cqw;
+  --angle: 8deg;
+}
+.colophon,
+.colophon nav,
+.colophon a,
+.colophon button,
+.inspired,
+.colophon .source-link {
+  display: flex;
+  align-items: center;
+}
+.colophon .source-link {
+  color: var(--muted);
+  gap: 6px;
+}
+.colophon .source-link.is-pending {
+  cursor: default;
+}
+.colophon .source-link.icon-only {
+  min-height: 0;
+  padding: 0;
+}
+.colophon {
+  padding: 30px 0 41px;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 480;
+  gap: 24px;
+  border-top: 1px solid var(--line);
+}
+.colophon nav {
+  gap: clamp(15px, 2.6vw, 44px);
+}
+.colophon a,
+.inspired,
+.colophon button {
+  gap: 7px;
+}
+.inspired,
+.inspired a {
+  display: inline-flex;
+  align-items: center;
+}
+.inspired {
+  gap: 8px;
+}
+.inspired a {
+  color: var(--ink);
+  gap: 5px;
+}
+.colophon nav a:hover,
+.colophon button:hover,
+.inspired a:hover {
+  color: var(--tint);
+}
+.colophon button svg {
+  transition: translate 0.2s;
+}
+.colophon button:hover svg {
+  translate: 0 -4px;
+}
+@media (max-width: 900px) {
+  .colophon {
+    flex-wrap: wrap;
+    font-size: 13px;
+  }
+  .colophon nav {
+    order: -1;
+    width: 100%;
+    justify-content: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+    gap: 6vw;
+  }
+  .colophon nav a {
+    min-height: 32px;
+  }
+  .farewell {
+    margin-block: 3% 8%;
+  }
+}
+@media (max-width: 580px) {
+  .play-footer {
+    padding-top: 50px;
+  }
+  .footer-note {
+    font-size: 18px;
+    top: -18%;
+    right: 2%;
+  }
+  .footer-note svg {
+    width: 1.55em;
+  }
+  .colophon {
+    gap: 16px;
+    padding-block: 16px 28px;
+    font-size: 12px;
+  }
+  .colophon nav {
+    padding-bottom: 16px;
+    font-size: 13px;
+  }
+  .colophon .inspired {
+    gap: 5px;
+  }
+  .colophon .inspired a,
+  .colophon button {
+    gap: 3px;
+  }
+  .word-key:before {
+    content: '';
+    position: absolute;
+    inset: 0 -5px;
+  }
+}
+@media (max-width: 360px) {
+  .colophon {
+    justify-content: center;
+  }
+}
