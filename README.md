@@ -51,7 +51,7 @@ See the [live Docs section](https://metasploit2831.github.io/mimo/#docs) for fra
 
 ## Analytics
 
-The site is wired for Google Analytics 4, but tracking stays off until a measurement ID is supplied. To enable it for a deployment, create a Web data stream in Google Analytics, copy its `G-XXXXXXXXXX` Measurement ID, and build with:
+The site is wired for Google Analytics 4. The production deployment uses the Mimo web stream `G-XXJ9C7BWKF`. For another deployment, create a Web data stream in Google Analytics, copy its `G-XXXXXXXXXX` Measurement ID, and build with:
 
 ```sh
 VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX npm run build
